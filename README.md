@@ -37,7 +37,7 @@ AUTH_URL=http://localhost:3000
 
 ## 🌐 Deploy
 
-Proyecto desplegado en Vercel: [tu-url.vercel.app](https://tu-url.vercel.app)
+Proyecto desplegado en Vercel: [tu-url.vercel.app](mi-proyecto-next-ashy.vercel.app)
 
 ## 👤 Autor
 
